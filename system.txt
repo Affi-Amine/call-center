@@ -1,0 +1,52 @@
+Système de Gestion de Centre d’Appels (CCMS)
+
+(نظام إدارة مركز النداء)
+
+🎯 Objectif
+
+Permettre une gestion efficace des agents et des activités du centre d’appel, tout en offrant à l’administrateur un contrôle et un suivi en temps réel.
+
+⸻
+
+👤 Rôles du système
+	1.	Agent / Personnel (الموظف / الوكيل)
+	•	Connexion sécurisée au système.
+	•	Accès à son planning et aux appels assignés.
+	•	Enregistrement des appels traités (client, durée, résultat).
+	•	Consultation des statistiques personnelles.
+	•	Messagerie interne avec l’administrateur ou le superviseur.
+	2.	Administrateur (المدير / المشرف)
+	•	Gestion des comptes agents (ajout, modification, suppression).
+	•	Visualisation et suivi des appels en temps réel.
+	•	Gestion des plannings et affectation des équipes.
+	•	Génération de rapports d’activité et de performance.
+	•	Supervision de la qualité des appels (écoute et contrôle).
+
+⸻
+
+📱 Fonctionnalités principales
+
+Pour le Personnel :
+	•	Authentification et sécurité.
+	•	Tableau de bord personnalisé.
+	•	Historique des appels traités.
+	•	Notifications internes (changements de planning, directives).
+	•	Messagerie interne.
+
+Pour l’Administrateur :
+	•	Gestion complète des utilisateurs.
+	•	Dashboard global du centre.
+	•	Suivi des indicateurs de performance (KPI).
+	•	Affectation des horaires et suivi des shifts.
+	•	Génération de rapports exportables (PDF, Excel).
+	•	Supervision en temps réel des appels.
+
+⸻
+
+🔎 Scénarios utilisateurs (User Scenarios)
+Rôle
+Scénario
+Agent
+Se connecter, consulter son planning, répondre aux appels, enregistrer les données des clients et vérifier ses statistiques à la fin du shift.
+Administrateur
+Ajouter un nouvel agent, superviser les appels en cours, générer le rapport quotidien et ajuster les plannings si nécessaire.
